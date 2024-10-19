@@ -1,0 +1,1 @@
+A detailed showcase about every option of the calculator and how to use them.
